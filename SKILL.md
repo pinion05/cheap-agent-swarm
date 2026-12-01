@@ -1,6 +1,6 @@
 ---
 name: cheap-agent-swarm
-version: 1.0.0
+version: 1.0.1
 source: https://github.com/pinion05/cheap-agent-swarm
 description: >-
   저비용 subagent 스웜 프리셋. 하나의 조사·작업을 10개 이상의 서브태스크로
