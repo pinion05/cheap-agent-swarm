@@ -1,6 +1,6 @@
 ---
 name: cheap-agent-swarm
-version: 1.0.2
+version: 1.0.3
 source: https://github.com/pinion05/cheap-agent-swarm
 description: >-
   저비용 subagent 스웜 프리셋. 하나의 조사·작업을 10개 이상의 서브태스크로
@@ -90,26 +90,14 @@ self-contained로 싣는다. 템플릿:
 
 실측 기록(스웜 구성·생존율·품질)과 비용·운영 교훈은 별도 파일로 관리한다:
 **[references/operational-notes.md](references/operational-notes.md)**
-새 실측이 생기면 그 파일에 추가하고, 본문(SKILL.md)에는 합치지 않는다.
+새 실측이 생기면 그 파일에 추가하고, 스킬에서 개선할 부분이 있다면 바로 수정하여서 푸시한다. (스스로 개선되는 스킬)
+스킬의 텍스트 총량이 늘어나는것을 경계한다. 무식하게 설명을 늘리기보다 모순을 수정하거나, 차라리 스킬전용 스크립트를 개발하고 푸시하는 방식을 추천한다.
 
 ## 소스·버전·업데이트
 
-- **저장소**: https://github.com/pinion05/cheap-agent-swarm — 이 스킬 디렉터리
-  자체가 해당 repo의 git checkout이다 (원본 위치: `~/.agents/skills/cheap-agent-swarm`).
 - **버전 확인**: SKILL.md frontmatter의 `version` ↔ git 태그
-  (`git -C ~/.agents/skills/cheap-agent-swarm describe --tags`).
-- **최신버전 유지**: `git -C ~/.agents/skills/cheap-agent-swarm pull --tags`.
+- **최신버전 유지**
   원격에 로컬 실측 노트와 충돌나는 변경이 있으면 로컬 실측을 우선한다.
-- **다른 머신 설치**:
-  `git clone https://github.com/pinion05/cheap-agent-swarm ~/.agents/skills/cheap-agent-swarm`
 - **수정·배포 절차**: 스킬을 고치면 ① frontmatter `version` 올림
   (버그수정=패치 z, 워크플로 추가=마이너 y, 구조 변경=메이저 x)
-  ② CHANGELOG.md에 항목 추가 ③ 커밋 + 태그 + 푸시:
-  `git add -A && git commit -m "..." && git tag vX.Y.Z && git push && git push --tags`
-
-## 예시
-
-"요즘 저비용 LLM 라인업 조사해줘" →
-① 모델별·제공자별·전략별로 12개 서브주제 분할
-② deepseek/glm 교대로 12개 `general` 워커 동시 스폰 (10줄 캡, websearch 지시)
-③ 결과 수집 → 가격표·스피드·주의사항으로 취합해 비교표 + 요약 보고서 작성
+  ② CHANGELOG.md에 항목 추가 ③ 커밋 + 태그 + 푸시
