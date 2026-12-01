@@ -1,3 +1,5 @@
+> 이 파일은 opencode-team 의 `references/swarm-notes.md` 로 이동했습니다(2026-12-01 병합). 아래는 이전 시점의 원본입니다.
+
 # 운영 노트 — 실측 기록
 
 cheap-agent-swarm의 실측 결과와 그로부터 나온 비용·운영 교훈.

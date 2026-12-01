@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.0 (2026-12-01) — opencode-team 으로 병합
+
+- 구조 변경(메이저): 스킬 전체를 [opencode-team](https://github.com/pinion05/opencode-team) 1.1.x 에 흡수.
+  워크플로는 레시피 A, 운영 노트는 `references/swarm-notes.md`, 버전 규칙은 §10 으로.
+  두 스킬이 같은 행동을 다르게 서술한 8개 항목은 측정해 정리(opencode-team `references/experiments.md` E12).
+  이 저장소는 읽기 전용으로 아카이브.
+
+
 ## 1.0.4 (2026-12-01)
 
 - 모델 믹싱 권장: 가능하면 2가지 이상 모델을 섞어 호출 — 모델별 행동성격 차이로 다채롭고 보완적

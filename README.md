@@ -1,3 +1,6 @@
+> **이 저장소는 아카이브되었습니다.** 이 스킬은 2026-12-01 에 [opencode-team](https://github.com/pinion05/opencode-team) 에 병합되었습니다
+> (레시피 A · `scripts/swarm.sh` · `references/swarm-notes.md`). 아래는 병합 직전의 README 입니다.
+
 # cheap-agent-swarm
 
 저비용 subagent 스웜 프리셋 — 하나의 조사·작업을 10개 이상의 독립 청크로 쪼개,
