@@ -1,6 +1,6 @@
 ---
 name: cheap-agent-swarm
-version: 1.0.3
+version: 1.0.4
 source: https://github.com/pinion05/cheap-agent-swarm
 description: >-
   저비용 subagent 스웜 프리셋. 하나의 조사·작업을 10개 이상의 서브태스크로
@@ -31,6 +31,7 @@ opencode models | grep vibe-proxy
 ```
 
 `deepseek`와 `flash`가 이름에 들어간 저비용 라인을 골라 쓴다.
+모델은 가능하다면 2가지 이상 섞어서 호출한다. 모델별로 행동성격이 다르기때문에 더욱 다채롭고 보완적으로 사용할 수 있다.
 (`mistral-large`, `zai-glm-5-3` 등도 고를 수 는 있으나 저비용이 아님)
 
 ## 워크플로
@@ -96,8 +97,7 @@ self-contained로 싣는다. 템플릿:
 ## 소스·버전·업데이트
 
 - **버전 확인**: SKILL.md frontmatter의 `version` ↔ git 태그
-- **최신버전 유지**
-  원격에 로컬 실측 노트와 충돌나는 변경이 있으면 로컬 실측을 우선한다.
+- **항상최신버전 유지**:작업전에는 항상 원격과 비교를한다.
 - **수정·배포 절차**: 스킬을 고치면 ① frontmatter `version` 올림
   (버그수정=패치 z, 워크플로 추가=마이너 y, 구조 변경=메이저 x)
   ② CHANGELOG.md에 항목 추가 ③ 커밋 + 태그 + 푸시
